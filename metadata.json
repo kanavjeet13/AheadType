@@ -1,0 +1,8 @@
+{
+  "name": "AheadType",
+  "description": "Keyboard-first read-ahead typing trainer built to eliminate word-boundary pauses and train eyes-ahead fluency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
